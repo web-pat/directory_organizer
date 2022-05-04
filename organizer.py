@@ -33,6 +33,7 @@ actions = {
     ".avi": folders["Videos"],
     ".mkv": folders["Videos"],
     ".m4v": folders["Videos"],
+    ".webm": folders["Videos"],
     
     ".rar": folders["Archives"],
     ".zip": folders["Archives"],
